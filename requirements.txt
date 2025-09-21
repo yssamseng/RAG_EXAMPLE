@@ -1,0 +1,30 @@
+## Core LangChain
+langchain
+langchain-community
+langchain-openai
+# langchain-google-genai
+langchain-ollama
+
+## Vector stores and retrievers
+faiss-cpu
+# bm25
+rank_bm25
+
+## Document processing
+unstructured
+msoffcrypto-tool
+openpyxl
+pandas
+python-docx
+# pdfminer.six
+# pi-heif
+# unstructured-inference
+# layoutparser
+# pdf2image
+
+## Embeddings and ML
+sentence-transformers
+
+## Utilities
+python-dotenv
+# tiktoken

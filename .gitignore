@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+# *.env
+# .env
+# .env.*
+*.sqlite3
+
+# VS Code
+.vscode/
+.history/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
