@@ -71,7 +71,7 @@ prompt = ChatPromptTemplate.from_messages([
 # llm model
 # llm = ChatOpenAI(model="gpt-5-mini", temperature=0)
 from langchain_ollama import OllamaLLM
-llm = OllamaLLM(model="qwen3:32b")
+llm = OllamaLLM(model="qwen3:8b")
 
 # chain
 # chain = retriever | prompt | llm | StrOutputParser()
